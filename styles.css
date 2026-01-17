@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: hsl(240, 78%, 98%);
+    background-image: url("images/bg-bottom.svg"), url("images/bg-top.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: left bottom, top right;
+    background-size: 20%, 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+}
+
+.pricing__component {
+    width: 100%;
+    max-width: 1100px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.pricing {
+    margin-bottom: 4rem;
+}
+
+.pricing__title {
+    font-size: 2rem;
+    color: hsl(232, 13%, 33%);
+    margin-bottom: 1.5rem;
+}
+
+.plans__toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.plans__label {
+    color: hsl(233, 13%, 49%);
+    font-size: 0.9rem;
+}
+
+.toggle {
+    position: relative;
+    width: 46px;
+    height: 24px;
+}
+
+
+.toggle__bar {
+    position: absolute;
+    inset: 0;
+    background: Linear-gradient(hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+.toggle__bar:before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background-color: white;
+    border-radius: 50%;
+    top: 3px;
+    left: 4px;
+}
+
+.pricing__cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.card {
+    width: 100%;
+    max-width: 320px;
+    background: hsl(0, 0%, 100%);
+    border-radius: 0.5rem;
+    padding: 0.75rem 2rem;
+    color: hsl(232, 13%, 33%);
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    box-shadow: 0 10px 25px hsl(238, 68%, 83%);
+    min-width: 0;
+}
+
+.plans__title {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.plans__price {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.plans__features {
+    list-style: none;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.plans__features .plans__feature {
+    border-top: 1px solid #ccc;
+    padding: 0.5rem;
+}
+
+.card .btn {
+    margin-top: auto;
+}
+
+.btn {
+    padding: 0.95rem 1rem;
+    background: Linear-gradient(hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    color: hsl(240, 78%, 98%);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+.featured_card {
+    transform: scale(1.1);
+    background: Linear-gradient(hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    color: hsl(240, 78%, 98%);
+}
+
+.featured_card .plans__price {
+    color: hsl(240, 78%, 98%);
+}
+
+.btn__featured {
+    background: hsl(240, 78%, 98%);
+    color: hsl(238, 63%, 64%);
+}
+
+@media (max-width: 768px) {
+    .pricing__cards {
+        flex-direction: column;
+    }
+}
